@@ -1,0 +1,1 @@
+function generateUUID(){return Utilities.getUuid();}

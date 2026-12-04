@@ -1,0 +1,1 @@
+function generateVoucherCode(){const s=getSheet();return `${CONFIG.PREFIX}-${new Date().getFullYear()}-${Utilities.formatString("%06d",Math.max(1,s.getLastRow()))}`;}

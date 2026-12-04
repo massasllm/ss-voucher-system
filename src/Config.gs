@@ -1,0 +1,1 @@
+const CONFIG={APP_NAME:"S&S Ink Tattoo",SHEET_NAME:"Vouchers",PREFIX:"SS"};

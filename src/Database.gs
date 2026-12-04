@@ -1,0 +1,1 @@
+function getSheet(){return SpreadsheetApp.getActive().getSheetByName(CONFIG.SHEET_NAME);}
